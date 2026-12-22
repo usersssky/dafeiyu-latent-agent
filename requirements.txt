@@ -1,0 +1,8 @@
+torch>=2.2.0
+transformers>=4.45.0,<5.0.0
+peft>=0.13.0
+accelerate>=0.34.0
+openai>=1.50.0
+tqdm>=4.66.0
+# Windows/Linux NVIDIA GPU (RTX 4070) 建议安装以启用 4-bit QLoRA：
+# pip install bitsandbytes>=0.44.0
